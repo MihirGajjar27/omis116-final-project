@@ -1,0 +1,2 @@
+timestamp,epoch,global_step,train_loss,val_loss,val_recall_at_1,val_recall_at_5,val_recall_at_10,val_mrr_at_10,val_ndcg_at_10,val_median_rank,val_mean_rank,train_steps,finite_train_steps,skipped_non_finite_batches,non_finite_ratio,val_batches,val_finite_loss_batches,val_non_finite_loss_batches,epoch_seconds
+2026-03-09T03:18:23Z,1,29816,1.9067778031156566,2.064567429944873,0.2763671875,0.79296875,0.953125,0.4828628782242063,0.5956264750949043,3.0,3.697265625,29816,29816,0,0.0,64.0,64.0,0.0,7516.6

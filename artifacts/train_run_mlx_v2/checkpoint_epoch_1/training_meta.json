@@ -1,0 +1,10 @@
+{
+  "base_student_model": "bge-small",
+  "distill_field": "distill_v3",
+  "max_seq_length": 128,
+  "saved_at": "2026-03-09T03:18:23Z",
+  "epoch": 1,
+  "global_step": 29816,
+  "best_metric_name": "val_mrr_at_10",
+  "best_metric_value": 0.4854844835069445
+}
